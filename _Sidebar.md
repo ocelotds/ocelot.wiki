@@ -10,6 +10,6 @@ Guide backend
   - [Spring](spring)
 
 Guide frontend
-  - HTML/js
-  - angularjs
-  - knockoutjs
+  - [HTML/js](html)
+  - [AngularJs](angularjs)
+  - [KnockoutJs](knockoutjs)
