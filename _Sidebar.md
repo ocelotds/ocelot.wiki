@@ -1,4 +1,5 @@
 [Ocelot](Home)
+[How to](howto)
 
 Guide server
   - [Glassfish](glassish)
