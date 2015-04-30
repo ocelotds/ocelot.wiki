@@ -1,5 +1,5 @@
 ## Use with EJB
-It's with CDI utilisation the best way to use Ocelot, but you have to deploy your project in Full JEE server like glassfish.
+It's the best way to use Ocelot, but you have to deploy your project in Full JEE server like glassfish.
 
 You have just annotate EJB that you like expose to the client.
 ```java
