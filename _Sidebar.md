@@ -2,13 +2,16 @@
 [How to](howto)  
 Guide server
 - [Glassfish](glassish)
-- [Tomcat](tomcat)  
+- [Tomcat](tomcat)
+
 Guide backend
 - [EJB](ejb)
 - [CDI](cdi)
-- [Spring](spring)  
+- [Spring](spring)
+
 Guide frontend
 - [HTML/js](html)
 - [AngularJs](angularjs)
-- [KnockoutJs](knockoutjs)  
+- [KnockoutJs](knockoutjs)
+
 Extends Ocelot
