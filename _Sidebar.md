@@ -1,11 +1,14 @@
 [Ocelot](ocelot)
+
 Guide server
   - [Glassfish](glassish)
   - [Tomcat](tomcat)
+
 Guide backend
   - [EJB](ejb)
   - [CDI](cdi)
   - [Spring](spring)
+
 Guide frontend
   - HTML/js
   - angularjs
