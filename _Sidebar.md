@@ -14,4 +14,4 @@ Guide frontend
 - [AngularJs](angularjs)
 - [KnockoutJs](knockoutjs)
 
-Extends Ocelot
+[Extends Ocelot](spi)
