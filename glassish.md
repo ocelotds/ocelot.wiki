@@ -6,10 +6,10 @@ For early adopters of Java EE releases, GlassFish Server is an ideal way to lear
 
 Glassfish is the easiest way to use Ocelot, cause everything is in glassfish with lastest reference implementation. Also, just ocelot dependency, and use it.
 
-``xml
-<dependency>
-   <groupId>fr.hhdev</groupId>
-   <artifactId>ocelot-core</artifactId>
-   <version>1.0.0</version>
-</dependency>
-``
+```xml
+  <dependency>
+      <groupId>fr.hhdev</groupId>
+      <artifactId>ocelot-core</artifactId>
+      <version>1.0.0</version>
+  </dependency>
+```
