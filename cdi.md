@@ -34,7 +34,7 @@ There are 4 main types of Scope with CDI :
 - RequestScoped
 - ConversationScoped
 
-This 4 scopes have no impact in ocelot, use annotation following.
+****This 4 scopes have no impact in ocelot, use annotation following.
 
 And 2 pseudos scopes
 - Singleton
