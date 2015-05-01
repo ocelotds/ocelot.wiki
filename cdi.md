@@ -27,7 +27,7 @@ token.onFault = function (fault) {
 };
 ```
 ## Scope managements
-####For EJB, all scopes are managed by types of EJB
+####For CDI, all scopes are managed by types of CDI
 There are 4 main types of Scope with CDI :  
 - ApplicationScoped
 - SessionScoped
