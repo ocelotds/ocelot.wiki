@@ -34,6 +34,7 @@ There are 3 EJB main types :
 - Stateless
 - Stateful
 - Singleton  
+
 Ocelot manage 2 type of scope :  
 - Scope.MANAGED (default)
 - Scope.SESSION
