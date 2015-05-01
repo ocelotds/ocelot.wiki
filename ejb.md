@@ -39,6 +39,7 @@ Ocelot manage 2 types of scope :
 - Scope.MANAGED (default)
 - Scope.SESSION
 
+Ocelot Scope doesn't impact effective scope for EJB, scope of EJB is used.
 Results :  
 - Stateless + MANAGED = REQUEST Scope
 - Stateless + SESSION = REQUEST Scope
