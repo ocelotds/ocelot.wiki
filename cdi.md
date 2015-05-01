@@ -26,3 +26,28 @@ token.onFault = function (fault) {
 	alert(fault.message + "\n" + fault.classname + "\n" + fault.stacktrace.join('\n'));
 };
 ```
+## Scope managements
+####For EJB, all scopes are managed by types of EJB
+There are 4 main types of Scope with CDI :  
+- ApplicationScoped
+- SessionScoped
+- RequestScoped
+- ConversationScoped
+
+And 2 pseudo scope- Singleton
+- Singleton
+- Dependent
+
+Ocelot manage 2 types of scope :  
+- Scope.MANAGED (default)
+- Scope.SESSION
+
+Results :  
+- Stateless + MANAGED = REQUEST Scope
+- Stateless + SESSION = REQUEST Scope
+- Stateful + SESSION = SESSION Scope
+- Stateful + MANAGED = SESSION Scope
+- Singleton + MANAGED = APPLICATION Scope
+- Singleton + SESSION = APPLICATION Scope
+
+
