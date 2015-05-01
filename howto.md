@@ -6,7 +6,7 @@ Add dependency in your maven web project
   <dependency>
       <groupId>fr.hhdev</groupId>
       <artifactId>ocelot-core</artifactId>
-      <version>1.0.0</version>
+      <version>1.0.0-SNAPSHOT</version>
   </dependency>
 ```
 ### Annotate services
