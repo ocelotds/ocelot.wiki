@@ -1,4 +1,6 @@
-#Comment publier sur central.sonatype.org !!!
+#Comment publier sur central.sonatype.org !!!  
+Je rajoute cette page, pas que la procédure soit dur, mais bon pas des plus imple non plus.
+
 Sources 
 [ossrh-guide](http://central.sonatype.org/pages/ossrh-guide.html)  
 [apache-maven](http://central.sonatype.org/pages/apache-maven.html)  
@@ -180,22 +182,5 @@ puis
 ## publish release
 puis 
 ```sh
-/pathmaven/mvn -DskipTests=true deploy
+/pathmaven/mvn -DskipTests=true deploy -P release
 ```
-
-
-
-
-
-
-
-
-
-
-## Parametrage du pom.xml
-Il faut maintenant rajouter quelques petites chose au pom.
-
-
-
-
-https://oss.sonatype.org/content/repositories/snapshots/fr/hhdev/
