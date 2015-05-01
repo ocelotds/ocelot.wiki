@@ -29,7 +29,7 @@ token.onFault = function (fault) {
 ```
 
 ## Scope managements
-####For EJB, all scope is managed by types of EJB
+####For EJB, all scopes are managed by types of EJB
 There are 3 EJB main types :  
 - Stateless
 - Stateful
@@ -46,4 +46,5 @@ Results :
 - Singleton + MANAGED = APPLICATION Scope
 - Singleton + SESSION = APPLICATION Scope
 
-
+###highlight
+For Stateless bean, don't stocke anything inside the EJB, cause, no garantie that an other user don't share the bean with an other, EJB is taken in a pool, not generate each time.
