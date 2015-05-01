@@ -4,7 +4,7 @@ It's the best way to use Ocelot, but you have to deploy your project in Full JEE
 You have just annotate EJB that you like expose to the client.
 ```java
 @Stateless
-@DataService(resolverid = Constants.Resolver.EJB)
+@DataService(id = Constants.Resolver.EJB)
 public class TestEJBService {
   public Result exposedMethodToGetResult(Arg1 arg1, Arg2 arg2, Collection<Arg3> args3) {
      ...
@@ -27,3 +27,23 @@ token.onFault = function (fault) {
 	alert(fault.message + "\n" + fault.classname + "\n" + fault.stacktrace.join('\n'));
 };
 ```
+
+## Scope managements
+####For EJB, all scope is managed by types of EJB
+There are 3 EJB main types :  
+- Stateless
+- Stateful
+- Singleton
+Ocelot manage 2 type of scope :  
+- Scope.MANAGED (default)
+- Scope.SESSION
+
+Results :  
+- Stateless + MANAGED = REQUEST Scope
+- Stateless + SESSION = REQUEST Scope
+- Stateful + SESSION = SESSION Scope
+- Stateful + MANAGED = SESSION Scope
+- Singleton + MANAGED = APPLICATION Scope
+- Singleton + SESSION = APPLICATION Scope
+
+
