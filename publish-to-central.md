@@ -53,6 +53,13 @@ Il faut maintenant parametrer le pom du projet que vous voulez publier.
 	</licenses>
 ```
 	
+### propriété du scm
+```XML
+	<properties>
+		<project.scm.id>hhdevelopment</project.scm.id>
+	</properties>
+```
+
 ### les urls scm
 ```XML
 	<scm>
@@ -150,7 +157,12 @@ Ce fichiers en fonction de l'os peut être à plusieurs endroits differents, le 
       <username>user_jira</username>
       <password>motdepasse_jira</password>
     </server>
-  </servers>
+    <server>
+      <id>hhdevelopment</id>
+      <username>user_scm</username>
+      <password>motdepasse_scm</password>
+    </server>
+</servers>
 ```
 ##### Notez l'id qui correspond à celui spécifié dans la partie distributionManagment du pom.xml
 
