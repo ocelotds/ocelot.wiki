@@ -34,6 +34,8 @@ There are 4 main types of Scope with CDI :
 - RequestScoped
 - ConversationScoped
 
+This 4 scopes have no impact in ocelot, use annotation following.
+
 And 2 pseudos scopes
 - Singleton
 - Dependent
@@ -45,15 +47,9 @@ Ocelot manage 2 types of scope :
 Ocelot Scope doesn't impact effective scope for CDI Bean, scope of Bean is used.
 
 Results :  
-- ApplicationScoped + MANAGED = APPLICATION Scope
-- ApplicationScoped + SESSION = APPLICATION Scope
-- SessionScoped + MANAGED = SESSION Scope
-- SessionScoped + SESSION = SESSION Scope
-- RequestScoped + MANAGED = REQUEST Scope
-- RequestScoped + SESSION = REQUEST Scope
-- ConversationScoped + MANAGED = SESSION Scope
-- ConversationScoped + SESSION = SESSION Scope
 - Singleton + MANAGED = APPLICATION Scope
 - Singleton + SESSION = APPLICATION Scope
-- Dependent + MANAGED = REQUEST Scope
-- Dependent + SESSION = REQUEST Scope
+- Dependent + MANAGED = SESSION Scope
+- Dependent + SESSION = SESSIONScope
+- NONE + MANAGED = REQUEST Scope
+- NONE + SESSION = REQUEST Scope
