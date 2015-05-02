@@ -45,6 +45,12 @@ Bien noter la passphrase
 OK, a ce stade le plus dur est fait....  
 Il faut maintenant parametrer le pom du projet que vous voulez publier.
 
+### description et site 
+```XML
+	<description>Framework  for communication way between java and javascript</description>	
+	<url>https://github.com/hhdevelopment</url>
+```
+
 ### les développeurs
 ```XML
 	<developers>
