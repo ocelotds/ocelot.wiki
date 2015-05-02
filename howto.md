@@ -1,6 +1,6 @@
 ## How to use : 
 ### Dependencies
-Add dependency in your maven web project
+Add _ocelot-core_ dependency in your maven web project
 
 ```xml
   <dependency>
@@ -9,8 +9,8 @@ Add dependency in your maven web project
       <version>1.0.0-SNAPSHOT</version>
   </dependency>
 ```
-### Annotate services
-Set service is accesible from javasccript front end
+### Annotate service
+Declare service as accesible from javasccript front end
 ```java
 @Stateless
 @DataService(resolverid = Constants.Resolver.EJB)
@@ -19,7 +19,7 @@ public class TestEJBService {
 Compilation generate javascript stub by introspection of annotated classes
 
 ### Add Framework to html
-Add core and generated services in html page (these scripts are gived by servlets)
+Add core and generated services in html page (those scripts are provided by ocelot servlets)
 
 ```html
 	<body>
@@ -28,7 +28,7 @@ Add core and generated services in html page (these scripts are gived by servlet
 ```
 
 ### Use it
-Use services directement in your code
+Use services directly in your code
 
 ```javascript
 var srv = new TestEJBService();
@@ -42,13 +42,13 @@ token.onFault = function (fault) {
 ```
 
 ### Notifications 
-Message Driven bean features, can be use for implement a chat for example or notify something to the client.
+Message Driven bean features, can be used to implement a chat for example or notify something to the client.
 
 #### create MDB
-In javascript, do an instance of Mdb
+In javascript, create an instance of MDB
 
 ```javascript
-var mdb = new Mdb("mytopic"); // This Mdb listen topic "mytopic"
+var mdb = new Mdb("mytopic"); // This MDB listen topic "mytopic"
 mdb.onMessage = function (msg) {
    doSomethingWithMsg(msg); // string message
 };
