@@ -1,12 +1,22 @@
 #Comment publier sur central.sonatype.org !!!  
 Je rajoute cette page, pas que la procédure soit dur, mais bon pas des plus imple non plus.
 
-Sources 
+## Sources 
 [ossrh-guide](http://central.sonatype.org/pages/ossrh-guide.html)  
 [apache-maven](http://central.sonatype.org/pages/apache-maven.html)  
 ## Prérequis
 [Maven](http://maven.apache.org/)
 Java
+git
+
+Pour git
+setter les info du user et supprimer le sslVerify
+```sh
+git config --global http.sslVerify false
+git config --global user.email "your@email.com"
+git config --global user.name "pseudo"
+```
+
 
 ##Créer un ticket sur Sonatype  
 Sonatype uses JIRA to manage requests.  
