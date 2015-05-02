@@ -63,8 +63,8 @@ Il faut maintenant parametrer le pom du projet que vous voulez publier.
 ### les urls scm
 ```XML
 	<scm>
-		<connection>scm:git:git@github.com:hhdevelopment/ocelot.git</connection>
-		<developerConnection>scm:git:git@github.com:hhdevelopment/ocelot.git</developerConnection>
+		<connection>scm:git:https://github.com/hhdevelopment/ocelot.git</connection>
+		<developerConnection>scm:git:https://github.com/hhdevelopment/ocelot.git</developerConnection>
 		<url>git@github.com:hhdevelopment/ocelot.git</url>
 	</scm>	
 ```
