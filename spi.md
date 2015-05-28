@@ -10,7 +10,7 @@ Create librairie include implementations of DataServiceResolver
   <dependency>
       <groupId>fr.hhdev</groupId>
       <artifactId>ocelot-spi</artifactId>
-      <version>1.0.0</version>
+      <version>${ocelot.version}</version>
   </dependency>
 ```
  - Class
