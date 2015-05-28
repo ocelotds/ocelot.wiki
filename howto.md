@@ -6,7 +6,7 @@ Add _ocelot-core_ dependency in your maven web project
   <dependency>
       <groupId>fr.hhdev</groupId>
       <artifactId>ocelot-core</artifactId>
-      <version>1.0.2</version>
+      <version>${ocelot.version}</version>
   </dependency>
 ```
 ### Annotate classe service
