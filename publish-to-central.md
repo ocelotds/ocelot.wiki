@@ -210,5 +210,9 @@ puis
 ## publish release
 puis 
 ```sh
-/pathmaven/mvn -DskipTests=true deploy -P release
+/pathmaven/mvn release:clean release:prepare
+```
+## Valider les réponses sur les version puis : 
+```sh
+/pathmaven/mvn release:perform
 ```
