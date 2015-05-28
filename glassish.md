@@ -10,6 +10,6 @@ Glassfish is the easiest way to use Ocelot, cause everything is in glassfish wit
   <dependency>
       <groupId>fr.hhdev</groupId>
       <artifactId>ocelot-core</artifactId>
-      <version>1.0.0</version>
+      <version>${ocelot.version}</version>
   </dependency>
 ```
