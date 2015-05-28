@@ -9,13 +9,25 @@ Add _ocelot-core_ dependency in your maven web project
       <version>1.0.0-SNAPSHOT</version>
   </dependency>
 ```
-### Annotate service
+### Annotate classe service
 Declare service as accesible from javasccript front end
 ```java
 @Stateless
 @DataService(resolverid = Constants.Resolver.EJB)
 public class TestEJBService {
 ```
+
+### If you need services be cached on client annotate method
+```java
+@Stateless
+@DataService(resolverid = Constants.Resolver.EJB)
+public class TestEJBService {
+   String getMessage(int i) {...}
+   @JsCacheResult(minute=2)
+   String getMessageCached() {...} // this servicewill be cached during 2 minute on the client
+}
+```
+
 Compilation generate javascript stub by introspection of annotated classes
 
 ### Add Framework to html
