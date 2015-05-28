@@ -1,4 +1,4 @@
-## Use frontend cache feature
+## Use frontend cache features
 Ocelot allow simple cache on front end
 
 You have just annotate method that you like cache to the client.
