@@ -9,7 +9,7 @@ Guide backend
 - [EJB](ejb)
 - [CDI](cdi)
 - [Spring](spring)
-- [Cache](cache)
+- [Cache](cache features)
 
 Guide frontend
 - [HTML/js](html)
