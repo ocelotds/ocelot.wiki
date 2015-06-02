@@ -52,6 +52,7 @@ token.onResult = function (evt) {
 token.success = function (msg) {
   doSomethingWithMsg(msg); // string message
 };
+// and
 token.onFault = function (evt) {
 	var fault = evt.fault;
 	alert(fault.message + "\n" + fault.classname + "\n" + fault.stacktrace.join('\n'));
