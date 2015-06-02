@@ -45,10 +45,19 @@ Use services directly in your code
 ```javascript
 var srv = new TestEJBService();
 var token = srv.getMessage(Math.floor(Math.random()*10));
-token.onResult = function (msg) {
+token.onResult = function (evt) {
+  doSomethingWithMsg(evt.result);
+};
+// or
+token.success = function (msg) {
   doSomethingWithMsg(msg); // string message
 };
-token.onFault = function (fault) {
+token.onFault = function (evt) {
+	var fault = evt.fault;
+	alert(fault.message + "\n" + fault.classname + "\n" + fault.stacktrace.join('\n'));
+};
+// or
+token.fail = function (fault) {
 	alert(fault.message + "\n" + fault.classname + "\n" + fault.stacktrace.join('\n'));
 };
 ```
