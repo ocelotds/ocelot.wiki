@@ -26,7 +26,7 @@ Add _ocelot-web_ dependency in your maven web module project
       <version>${ocelot.version}</version>
   </dependency>
 ```
-_Don't add anything else in ear pom.xml_ add ocelot only in ejb.jar module and web.war module
+_Don't add anything else in ear pom.xml_. Add ocelot only in ejb.jar modules and web.war module, only one web module.
 
 ### beans.xml
 In all modules, web and ejb add bean.xml.
