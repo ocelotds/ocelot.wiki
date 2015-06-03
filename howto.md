@@ -1,5 +1,6 @@
 ## How to use : 
 ### Dependencies
+## For WAR Package ##
 Add _ocelot-web_ dependency in your maven web project
 
 ```xml
@@ -9,9 +10,8 @@ Add _ocelot-web_ dependency in your maven web project
       <version>${ocelot.version}</version>
   </dependency>
 ```
-For EAR Package \\
+## For EAR Package ##
 Add _ocelot-core_ dependency in your maven ejb module project
-
 ```xml
   <dependency>
       <groupId>fr.hhdev</groupId>
@@ -19,6 +19,28 @@ Add _ocelot-core_ dependency in your maven ejb module project
       <version>${ocelot.version}</version>
   </dependency>
 ```
+Add _ocelot-web_ dependency in your maven web module project
+
+_Don't add anything else in ear pom.xml_ add ocelot only in ejb.jar module and web.war module
+
+### beans.xml
+In all modules, web and ejb add bean.xml.
+
+But becarefull, don't add attribute _bean-discovery-mode="annotated"_
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/beans_1_1.xsd">
+</beans>
+```
+
+In web module add beans.xml in src/main/webapp/WEB-INF
+
+In ejb module add beans.xml in src/main/resources/META-INF
+
+Your beans.xml should be like this : 
+
 
 ### Annotate classe service
 Declare service as accesible from javasccript front end
