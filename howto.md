@@ -1,8 +1,7 @@
 ## How to use : 
 ### Dependencies
-## For WAR Package ##
+#### For WAR Package
 Add _ocelot-web_ dependency in your maven web project
-
 ```xml
   <dependency>
       <groupId>fr.hhdev</groupId>
@@ -10,7 +9,7 @@ Add _ocelot-web_ dependency in your maven web project
       <version>${ocelot.version}</version>
   </dependency>
 ```
-## For EAR Package ##
+#### For EAR Package ##
 Add _ocelot-core_ dependency in your maven ejb module project
 ```xml
   <dependency>
@@ -20,7 +19,13 @@ Add _ocelot-core_ dependency in your maven ejb module project
   </dependency>
 ```
 Add _ocelot-web_ dependency in your maven web module project
-
+```xml
+  <dependency>
+      <groupId>fr.hhdev</groupId>
+      <artifactId>ocelot-web</artifactId>
+      <version>${ocelot.version}</version>
+  </dependency>
+```
 _Don't add anything else in ear pom.xml_ add ocelot only in ejb.jar module and web.war module
 
 ### beans.xml
