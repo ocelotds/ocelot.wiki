@@ -1,6 +1,16 @@
 ## How to use : 
 ### Dependencies
-Add _ocelot-core_ dependency in your maven web project
+Add _ocelot-web_ dependency in your maven web project
+
+```xml
+  <dependency>
+      <groupId>fr.hhdev</groupId>
+      <artifactId>ocelot-web</artifactId>
+      <version>${ocelot.version}</version>
+  </dependency>
+```
+For EAR Package \\
+Add _ocelot-core_ dependency in your maven ejb module project
 
 ```xml
   <dependency>
@@ -9,6 +19,7 @@ Add _ocelot-core_ dependency in your maven web project
       <version>${ocelot.version}</version>
   </dependency>
 ```
+
 ### Annotate classe service
 Declare service as accesible from javasccript front end
 ```java
