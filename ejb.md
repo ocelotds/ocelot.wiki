@@ -35,7 +35,7 @@ There are 3 EJB main types :
 - Stateful
 - Singleton  
 
-The fron-end correspondance is :
+The front-end correspondance is :
  - EJB Stateless = REQUEST Scope
  - EJB Stateful = SESSION Scope
  - EJB Singleton = APPLICATION Scope
