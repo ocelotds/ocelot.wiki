@@ -35,15 +35,10 @@ There are 3 EJB main types :
 - Stateful
 - Singleton  
 
-Ocelot manage 2 types of scope :  
-- Scope.MANAGED (default)
-- Scope.SESSION
-
-Ocelot Scope doesn't impact effective scope for EJB, scope of EJB is used.
-Results :  
-- Stateless = REQUEST Scope
-- Stateful = SESSION Scope
-- Singleton = APPLICATION Scope
+The fron-end correspondance is :
+ - EJB Stateless = REQUEST Scope
+ - EJB Stateful = SESSION Scope
+ - EJB Singleton = APPLICATION Scope
 
 ###highlight
 For Stateless bean, don't stocke anything inside the EJB, cause, no garantie that an other user don't share the bean with an other, EJB is taken in a pool, not generate each time.
