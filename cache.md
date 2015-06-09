@@ -22,7 +22,8 @@ Add a result in cache is easy, but sometime you want to remove cache entry befor
 public class TestService {
   @JsCacheRemove(cls=TestService.class, methodName="methodCached", keys="id")
   public void doSomethingAndRemoveCache(Arg1 arg1) {
-     // After the success of this method all cache where the entry key is footprint of test.TestService.methodCached(arg1.getId()) will be remove on all clients connected.
+     // After the success of this method all cache where the entry key is footprint of 
+     // test.TestService.methodCached(arg1.getId()) will be remove on all clients connected.
      ...
   }
 }
