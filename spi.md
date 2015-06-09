@@ -22,6 +22,12 @@ public class MyResolver implements DataServiceResolver {
 	public Object resolveDataService(String dataService) throws DataServiceException {
 	// how to get dataService implementation
 	}
+	@Override
+	public Scope getScope(Class clazz) {
+           // Scope.MANAGED : The Scope is managed by the application.
+           // Scope.SESSION : The bean will be associate with the client session.
+    	   return Scope.MANAGED;
+	}
 ```
 And on the services 
 ```java
