@@ -31,6 +31,6 @@ public class MyResolver implements DataServiceResolver {
 ```
 And on the services 
 ```java
-@DataService(resolverid = "MyRID")
+@DataService(resolver = "MyRID")
 public class MyService {
 ```
