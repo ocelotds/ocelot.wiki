@@ -40,7 +40,7 @@ And 2 pseudos scopes
 - Singleton
 - Dependent
 
-The fron-end correspondance is :
+The front-end correspondance is :
  - CDI Bean Singleton = APPLICATION Scope
  - CDI Bean Dependent = SESSION Scope
  - CDI Bean = REQUEST Scope
