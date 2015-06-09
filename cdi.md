@@ -40,16 +40,7 @@ And 2 pseudos scopes
 - Singleton
 - Dependent
 
-Ocelot manage 2 types of scope :  
-- Scope.MANAGED (default)
-- Scope.SESSION
-
-Ocelot Scope doesn't impact effective scope for CDI Bean, scope of Bean is used.
-
-Results :  
-- Singleton + MANAGED = APPLICATION Scope
-- Singleton + SESSION = APPLICATION Scope
-- Dependent + MANAGED = SESSION Scope
-- Dependent + SESSION = SESSIONScope
-- NONE + MANAGED = REQUEST Scope
-- NONE + SESSION = REQUEST Scope
+The fron-end correspondance is :
+ - CDI Bean Singleton = APPLICATION Scope
+ - CDI Bean Dependent = SESSION Scope
+ - CDI Bean = REQUEST Scope
