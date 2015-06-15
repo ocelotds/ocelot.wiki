@@ -13,10 +13,12 @@ Add section in the standard web descriptor **web.xml**
 	<param-value>true</param-value>
 </context-param>
 ```
-## configure stacktrace size
-In your web project, you can specify the size of stacktrace throw on client side.
+## configure stacktrace size sent to client
+In your web project, you can specify the size of stacktrace sent on client side.
 
 The default value is **50**
+
+If you set **0** the stacktrace will be flush in backend logger
 
 In deed, you can internationalize the error message easily. Show i18n section [i18n](https://github.com/hhdevelopment/ocelot/wiki/i18n)
 
