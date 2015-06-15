@@ -10,6 +10,7 @@ Guide backend
 - [CDI](cdi)
 - [Spring](spring)
 - [Cache features](cache)
+- [Avanced](advanced)
 
 Guide frontend
 - [HTML/js](html)
