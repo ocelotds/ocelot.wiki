@@ -4,6 +4,8 @@ In your web project, you can specify if you want minify the javascript generated
 
 This is usefull for preserve the band width.
 
+The default value is **false**
+
 Add section in the standard web descriptor **web.xml**
 ``` xml
 <context-param>
@@ -13,6 +15,8 @@ Add section in the standard web descriptor **web.xml**
 ```
 ## configure stacktrace size
 In your web project, you can specify the size of stacktrace throw on client side.
+
+The default value is **50**
 
 In deed, you can internationalize the error message easily. Show i18n section [i18n](https://github.com/hhdevelopment/ocelot/wiki/i18n)
 
