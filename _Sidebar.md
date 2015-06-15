@@ -11,6 +11,7 @@ Guide backend
 - [Spring](spring)
 - [Cache features](cache)
 - [Avanced](advanced)
+- [I18N](i18n)
 
 Guide frontend
 - [HTML/js](html)
