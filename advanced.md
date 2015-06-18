@@ -1,4 +1,4 @@
-# Optionnal configuration
+# Optional configuration
 ## minify javascript
 In your web project, you can specify if you want minify the javascript generated.
 
