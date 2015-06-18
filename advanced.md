@@ -1,3 +1,4 @@
+From 1.3
 # Optional configuration
 ## minify javascript
 In your web project, you can specify if you want minify the javascript generated.
