@@ -15,6 +15,47 @@ public class TestService {
   }
 }
 ```
+#### JsCacheResult
+```java
+/**
+ * Define where should be store the result
+ * @return 
+ */
+Store store() default Store.BROWSER;
+int year() default 0;
+int month() default 0;
+int day() default 0;
+int hour() default 0;
+int minute() default 0;
+int second() default 0;
+int millisecond() default 0;
+/**
+ * Rules for parameters about key for cache, separate by coma<br>
+ * The order is important mostly if you want use JsCacheRemove<br>
+ * use json notation.<br>
+ * '*' : use all arguments in calculating cache key<br>
+ * 'obj.id' : mean that for compute the key the value of id from argument named obj will be used.<br>
+ * Exemple {"i", "u.id", "f.name"}
+ * @return set of used keys ordered
+ */
+String[] keys() default {"*"};
+
+public enum Store {
+	/**
+	 * The result will not be store in cache
+	 */
+	NONE, 
+	/**
+	 * The result should be store in browser storage (localStorage)
+	 */
+	BROWSER, 
+	/**
+	 * The result should be store in session storage (sessionStorage)
+	 */
+	SESSION;
+}
+```
+
 ### Remove Result to javascript Cache
 Add a result in cache is easy, but sometime you want to remove cache entry before the limit date.
 ```java
