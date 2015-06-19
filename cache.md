@@ -19,7 +19,9 @@ public class TestService {
 ```java
 /**
  * Define where should be store the result
- * @return 
+ * NONE The result will not be store in cache
+ * BROWSER The result should be store in browser storage (localStorage)
+ * SESSION The result should be store in session storage (sessionStorage)
  */
 Store store() default Store.BROWSER;
 int year() default 0;
@@ -39,21 +41,6 @@ int millisecond() default 0;
  * @return set of used keys ordered
  */
 String[] keys() default {"*"};
-
-public enum Store {
-	/**
-	 * The result will not be store in cache
-	 */
-	NONE, 
-	/**
-	 * The result should be store in browser storage (localStorage)
-	 */
-	BROWSER, 
-	/**
-	 * The result should be store in session storage (sessionStorage)
-	 */
-	SESSION;
-}
 ```
 
 ### Remove Result to javascript Cache
