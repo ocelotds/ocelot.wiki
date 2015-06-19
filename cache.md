@@ -57,7 +57,7 @@ public class TestService {
 }
 ```
 
-### Remove All Result in specific javascript Cache
+### Remove All Results in specific javascript Cache
 Add a result in cache is easy, but sometime you want to remove cache entry before the limit date.
 ```java
 @DataService(id = ...)
