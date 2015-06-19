@@ -7,7 +7,7 @@ You have just annotate method that you like cache to the client.
 package test;
 @DataService(id = ...)
 public class TestService {
-  @JsCacheResult(minute=2, keys={"a.id"})
+  @JsCacheResult(store=JsCacheResult.Store.BROWSER, minute=2, keys={"a.id"})
   public Result methodCached(A a, B b, Collection<C> cs) {
      // the result of this methode will be cached on the client.
      // The key entry is the footprint of test.TestService.methodCached(a.getId())
