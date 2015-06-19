@@ -7,7 +7,7 @@ You have just annotate method that you like cache to the client.
 package test;
 @DataService(id = ...)
 public class TestService {
-  @JsCacheResult(store=JsCacheResult.Store.BROWSER, minute=2, keys={"a.id"})
+  @JsCacheResult(store=JsCacheStore.BROWSER, minute=2, keys={"a.id"})
   public Result methodCached(A a, B b, Collection<C> cs) {
      // the result of this methode will be cached on the client.
      // The key entry is the footprint of test.TestService.methodCached(a.getId())
@@ -23,7 +23,7 @@ public class TestService {
  * BROWSER The result should be store in browser storage (localStorage)
  * SESSION The result should be store in session storage (sessionStorage)
  */
-Store store() default Store.BROWSER;
+JsCacheStore store() default JsCacheStore.BROWSER;
 int year() default 0;
 int month() default 0;
 int day() default 0;
@@ -52,6 +52,19 @@ public class TestService {
   public void doSomethingAndRemoveCache(Z z, A a) {
      // After the success of this method all cache where the entry key is footprint of 
      // test.TestService.methodCached(a.getId()) will be remove on all clients connected.
+     ...
+  }
+}
+```
+
+### Remove All Result in specific javascript Cache
+Add a result in cache is easy, but sometime you want to remove cache entry before the limit date.
+```java
+@DataService(id = ...)
+public class TestService {
+  @JsCacheRemoveAll(store=JsCacheStore.BROWSER)
+  public void doSomethingAndRemoveCache(Z z, A a) {
+     // After the success of this method all cache in BROWSER will be clear
      ...
   }
 }
