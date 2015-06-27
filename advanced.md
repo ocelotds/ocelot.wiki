@@ -2,9 +2,9 @@ From 1.3
 # Optional configuration
 ## minify/magnify javascript
 By default javascript ocelot-serves.js and ocelot-core.js are minified  
-This is usefull for preserve the band width.
+This is usefull for preserve the band width.  
 You can read them to magnify them.  
-In you html page add javascript with minify option for switch mode
+In you html page add javascript with minify option for switch mode  
 ``` html
     <body>
         <script src="ocelot-services.js?minify=false" type="text/javascript"></script>
