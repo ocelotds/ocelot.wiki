@@ -1,18 +1,14 @@
 From 1.3
 # Optional configuration
-## minify javascript
-In your web project, you can specify if you want minify the javascript generated.
-
+## minify/magnify javascript
+By default javascript ocelot-serves.js and ocelot-core.js are minified  
 This is usefull for preserve the band width.
-
-The default value is **false**
-
-Add section in the standard web descriptor **web.xml**
-``` xml
-<context-param>
-	<param-name>ocelot.minifyjs</param-name>
-	<param-value>true</param-value>
-</context-param>
+You can read them to magnify them.  
+In you html page add javascript with minify option for switch mode
+``` html
+    <body>
+        <script src="ocelot-services.js?minify=false" type="text/javascript"></script>
+        <script src="ocelot-core.js?minify=false" type="text/javascript"></script>
 ```
 ## configure stacktrace size sent to client
 In your web project, you can specify the size of stacktrace sent on client side.
