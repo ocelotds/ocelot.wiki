@@ -28,7 +28,7 @@ Add section in the standard web descriptor **web.xml**
 Understand that ocelot framework is completly asynchronous.  
 So if you try to call server before the connection is etablished, there will be probably a problem.  
 For fix this problem (not really one) the ocelotController have a method for add handlers for when the connection is ready.  
-It's particulary usefull for javascript testing for exemple
+It's particulary usefull for javascript testing for exemple with [Qunit](http://qunitjs.com/)
 ``` javascript
 ocelotController.addOpenEventListener(function(event) {
 	QUnit.test("Test MyService", function (assert) {
