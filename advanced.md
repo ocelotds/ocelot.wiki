@@ -24,3 +24,24 @@ Add section in the standard web descriptor **web.xml**
 	<param-value>50</param-value>
 </context-param>
 ```
+## Launch services at document loading
+Understand that ocelot framework is completly asynchronous.  
+So if you try to call server before the connection is etablished, there will be probably a problem.  
+For fix this problem (not really one) the ocelotController have a method for add handlers for when the connection is ready.  
+It's particulary usefull for javascript testing for exemple
+``` javascript
+ocelotController.addOpenEventListener(function(event) {
+	QUnit.test("Test MyService", function (assert) {
+		var done = assert.async();
+		var srv = new MyService();
+		var token = srv.getMessage(5);
+		token.success = function (msg) {
+			assert.equal(msg, "expected");
+			done();
+		};
+	};
+}
+```
+
+
+
