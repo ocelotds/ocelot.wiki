@@ -7,8 +7,8 @@ In javascript, create an instance of TopicConsumer
 
 ```javascript
 var mdb = new TopicConsumer("mytopic"); // This MDB listen topic "mytopic"
-mdb.onMessage = function (msg) {
-   doSomethingWithMsg(msg); // string message
+mdb.onMessage = function (payload) {
+   doSomethingWithMsg(payload); // payload in json string format
 };
 mdb.subscribe();
 ```
@@ -23,7 +23,7 @@ In java, publish message to all subcriber clients
 	public void publish() {
 		MessageToClient messageToClient = new MessageToClient();
 		messageToClient.setId("mytopic");
-		messageToClient.setResult("Message From server");
+		messageToClient.setResult("Message From server"); // You can send all serializable objects
 		wsEvent.fire(messageToClient);
 	}
 ```
