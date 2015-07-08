@@ -10,6 +10,7 @@ Guide backend
 - [CDI](cdi)
 - [Spring](spring)
 - [Cache features](cache)
+- [Notification features](notification)
 - [Avanced](advanced)
 - [I18N](i18n)
 
