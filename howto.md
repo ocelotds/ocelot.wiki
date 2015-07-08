@@ -108,7 +108,7 @@ Message Driven bean features, can be used to implement a chat for example or not
 In javascript, create an instance of MDB
 
 ```javascript
-var mdb = new Mdb("mytopic"); // This MDB listen topic "mytopic"
+var mdb = new TopicConsumer("mytopic"); // This MDB listen topic "mytopic"
 mdb.onMessage = function (msg) {
    doSomethingWithMsg(msg); // string message
 };
