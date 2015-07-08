@@ -104,8 +104,8 @@ token.fail = function (fault) {
 ### Notifications 
 Message Driven bean features, can be used to implement a chat for example or notify something to the client.
 
-#### create MDB
-In javascript, create an instance of MDB
+#### create TopicConsumer
+In javascript, create an instance of TopicConsumer
 
 ```javascript
 var mdb = new TopicConsumer("mytopic"); // This MDB listen topic "mytopic"
