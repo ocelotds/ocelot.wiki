@@ -3,8 +3,8 @@
 
 Guide server
 - [Oracle Glassfish 4](glassfish4)
-- [Apache TomEE 1.7](tomee)
 - [Redhat Wildfly 9](wildfly9)
+- [Apache TomEE 1.7](tomee)
 - [Apache Tomcat 7](tomcat7)
 
 Guide backend
