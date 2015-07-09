@@ -4,7 +4,7 @@ Apache TomEE, pronounced "Tommy", is an all-Apache Java EE 6 Web Profile certifi
 
 ##Dependencies
 Ocelot Framework use massively cdi. So ocelot need cdi implementation for worked.  
-TomEE use OpenWeb implementation, perfect...  
+TomEE use OpenWebBeans implementation, perfect...  
 However we have to add json-p api and implementation. 
 
 ###JAR Module
