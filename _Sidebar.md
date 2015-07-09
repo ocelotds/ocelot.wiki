@@ -3,8 +3,8 @@
 
 Guide server
 - [Glassfish](glassish)
-- [Apache TomEE](tomee)
-- [Apache Tomcat](tomcat)
+- [Apache TomEE 1.7](tomee)
+- [Apache Tomcat 7](tomcat7)
 
 Guide backend
 - [EJB](ejb)
