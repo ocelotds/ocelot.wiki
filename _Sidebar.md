@@ -4,9 +4,9 @@
 Guide server
 - [Oracle Glassfish 4](glassfish4)
 - [Redhat Wildfly 9](wildfly9)
-- [Oracle Weblogic 12](weblogic12)
+- *[Oracle Weblogic 12](weblogic12)*
 - [Apache TomEE 1.7](tomee)
-- [Apache Tomcat 7](tomcat7)
+- *[Apache Tomcat 7](tomcat7)*
 
 Guide backend
 - [EJB](ejb)
