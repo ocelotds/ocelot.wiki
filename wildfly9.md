@@ -1,4 +1,4 @@
-#[Glassfish 4](https://glassfish.java.net/)
+#[Wildfly 9](http://wildfly.org/)
 ##Overview
 WildFly is a flexible, lightweight, managed application runtime that helps you build amazing applications.  
 
