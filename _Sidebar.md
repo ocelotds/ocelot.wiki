@@ -2,7 +2,7 @@
 [How to](howto) 
 
 Guide server
-- [Glassfish 4](glassfish4)
+- [Oracle Glassfish 4](glassfish4)
 - [Apache TomEE 1.7](tomee)
 - [Redhat Wildfly 9](wildfly9)
 - [Apache Tomcat 7](tomcat7)
