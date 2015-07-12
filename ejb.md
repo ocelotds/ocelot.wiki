@@ -20,10 +20,10 @@ Like it, just call the EJB from client like it :
 ```javascript
 var srv = new TestEJBService();
 var token = srv.getMessage(Math.floor(Math.random()*10));
-token.onResult = function (result) {
+token.success= function (result) {
   doSomethingWithMsg(result); // payload
 };
-token.onFault = function (fault) {
+token.fail= function (fault) {
 	alert(fault.message + "\n" + fault.classname + "\n" + fault.stacktrace.join('\n'));
 };
 ```
