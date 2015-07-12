@@ -50,14 +50,14 @@ In ejb module add beans.xml in src/main/resources/META-INF
 Declare service as accesible from javascript front end
 ```java
 @Stateless
-@DataService(resolverid = Constants.Resolver.EJB)
+@DataService(resolver = Constants.Resolver.EJB)
 public class TestEJBService {
 ```
 
 ### If you need services be cached on client annotate method
 ```java
 @Stateless
-@DataService(resolverid = Constants.Resolver.EJB)
+@DataService(resolver = Constants.Resolver.EJB)
 public class TestEJBService {
    String getMessage(int i) {...}
    @JsCacheResult(minute=2)
@@ -67,7 +67,7 @@ public class TestEJBService {
 ### For remove cache from front-end just call method annotated with cache method information
 ```java
 @Stateless
-@DataService(resolverid = Constants.Resolver.EJB)
+@DataService(resolver = Constants.Resolver.EJB)
 public class TestEJBService {
    String getMessage(int i) {...}
    @JsCacheResult(minute=2)
