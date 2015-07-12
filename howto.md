@@ -31,7 +31,9 @@ _Don't add anything else in ear pom.xml_ (except your own dependencies). Add oce
 ### beans.xml
 In all modules, web and ejb add bean.xml.
 
-But becarefull, don't add attribute _bean-discovery-mode="annotated"_
+But becarefull, don't add attribute _bean-discovery-mode="annotated"_  
+Your beans.xml should be like this : 
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <beans xmlns="http://xmlns.jcp.org/xml/ns/javaee"
@@ -44,11 +46,8 @@ In web module add beans.xml in src/main/webapp/WEB-INF
 
 In ejb module add beans.xml in src/main/resources/META-INF
 
-Your beans.xml should be like this : 
-
-
 ### Annotate classe service
-Declare service as accesible from javasccript front end
+Declare service as accesible from javascript front end
 ```java
 @Stateless
 @DataService(resolverid = Constants.Resolver.EJB)
@@ -62,10 +61,21 @@ public class TestEJBService {
 public class TestEJBService {
    String getMessage(int i) {...}
    @JsCacheResult(minute=2)
-   String getMessageCached() {...} // this servicewill be cached during 2 minute on the client
+   String getMessageCached() {...} // this service will be cached during 2 minute on the client
 }
 ```
-
+### For remove cache from front-end just call method annotated with cache method information
+```java
+@Stateless
+@DataService(resolverid = Constants.Resolver.EJB)
+public class TestEJBService {
+   String getMessage(int i) {...}
+   @JsCacheResult(minute=2)
+   String getMessageCached() {...} // this service will be cached during 2 minute on the client
+   @JsCacheRemove(cls = TestEJBService.class, methodName = "getMessageCached")
+   String addMessage(String newEntry) {...} // this service will remove the cache on all client
+}
+```
 Compilation generate javascript stub by introspection of annotated classes
 
 ### Add Framework to html
@@ -87,14 +97,25 @@ token.onResult = function (evt) {
   doSomethingWithMsg(evt.result);
 };
 // or
+token.addEventListener("result", function (evt) {
+  doSomethingWithMsg(evt.result);
+});
+// or
 token.success = function (msg) {
   doSomethingWithMsg(msg); // string message
 };
+```
+```javascript
 // and
 token.onFault = function (evt) {
 	var fault = evt.fault;
 	alert(fault.message + "\n" + fault.classname + "\n" + fault.stacktrace.join('\n'));
 };
+// or
+token.addEventListener("fault", function (evt) {
+	var fault = evt.fault;
+	alert(fault.message + "\n" + fault.classname + "\n" + fault.stacktrace.join('\n'));
+});
 // or
 token.fail = function (fault) {
 	alert(fault.message + "\n" + fault.classname + "\n" + fault.stacktrace.join('\n'));
