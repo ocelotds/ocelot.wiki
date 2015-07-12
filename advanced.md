@@ -10,6 +10,7 @@ In you html page add javascript with minify option for switch mode
         <script src="ocelot-services.js?minify=false" type="text/javascript"></script>
         <script src="ocelot-core.js?minify=false" type="text/javascript"></script>
 ```
+
 From 1.3
 ## configure stacktrace size sent to client
 In your web project, you can specify the size of stacktrace sent on client side.  
@@ -25,6 +26,7 @@ Add section in the standard web descriptor **web.xml**
 	<param-value>50</param-value>
 </context-param>
 ```
+
 From 1.3
 ## Launch services at document loading
 Understand that ocelot framework is completly asynchronous.  
