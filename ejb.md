@@ -4,7 +4,7 @@ It's the best way to use Ocelot, but you have to deploy your project in Full Jav
 You have just annotate EJB that you like expose to the client.
 ```java
 @Stateless
-@DataService(id = Constants.Resolver.EJB)
+@DataService(resolver = Constants.Resolver.EJB)
 public class TestEJBService {
   public Result exposedMethodToGetResult(Arg1 arg1, Arg2 arg2, Collection<Arg3> args3) {
      ...
