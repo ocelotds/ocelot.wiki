@@ -1,7 +1,7 @@
-From 1.3
+From 1.4
 # Optional configuration
 ## minify/magnify javascript
-By default javascript ocelot-serves.js and ocelot-core.js are minified  
+By default javascript ocelot serves ocelot-services.js and ocelot-core.js minified  
 This is usefull for preserve the band width.  
 You can read them to magnify them.  
 In you html page add javascript with minify option for switch mode  
@@ -10,6 +10,7 @@ In you html page add javascript with minify option for switch mode
         <script src="ocelot-services.js?minify=false" type="text/javascript"></script>
         <script src="ocelot-core.js?minify=false" type="text/javascript"></script>
 ```
+From 1.3
 ## configure stacktrace size sent to client
 In your web project, you can specify the size of stacktrace sent on client side.  
 The default value is **50**  
@@ -24,6 +25,7 @@ Add section in the standard web descriptor **web.xml**
 	<param-value>50</param-value>
 </context-param>
 ```
+From 1.3
 ## Launch services at document loading
 Understand that ocelot framework is completly asynchronous.  
 So if you try to call server before the connection is etablished, there will be probably a problem.  
