@@ -3,7 +3,7 @@ It's the easiest way to use Ocelot, if you use a Full JEE server like glassfish,
 
 You have just annotate CDI BEan that you like expose to the client.
 ```java
-@DataService(resolverid = Constants.Resolver.CDI)
+@DataService(resolver = Constants.Resolver.CDI)
 public class TestCDIService {
   public Result exposedMethodToGetResult(Arg1 arg1, Arg2 arg2, Collection<Arg3> args3) {
      ...
