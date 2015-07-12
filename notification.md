@@ -21,8 +21,7 @@ In java, publish message to all subcriber clients
 	Event<MessageToClient> wsEvent;
 
 	public void publish() {
-		MessageToClient messageToClient = new MessageToClient();
-		messageToClient.setId("mytopic");
+		MessageToClient messageToClient = new MessageToClient("mytopic");
 		messageToClient.setResult("Message From server"); // You can send all serializable objects
 		wsEvent.fire(messageToClient);
 	}
