@@ -23,7 +23,6 @@ public class TestService {
  * BROWSER The result should be store in browser storage (localStorage)
  * SESSION The result should be store in session storage (sessionStorage)
  */
-JsCacheStore store() default JsCacheStore.BROWSER;
 int year() default 0;
 int month() default 0;
 int day() default 0;
@@ -33,11 +32,12 @@ int second() default 0;
 int millisecond() default 0;
 /**
  * Rules for parameters about key for cache, separate by coma<br>
- * The order is important mostly if you want use JsCacheRemove<br>
+ * The order is important<br>
  * use json notation.<br>
  * '*' : use all arguments in calculating cache key<br>
  * 'obj.id' : mean that for compute the key the value of id from argument named obj will be used.<br>
  * Exemple {"i", "u.id", "f.name"}
+ * finally if you set nothing that means that you want to remove all result of this method without considering arguments
  * @return set of used keys ordered
  */
 String[] keys() default {"*"};
@@ -46,7 +46,7 @@ String[] keys() default {"*"};
 ### Remove Result to javascript Cache
 Add a result in cache is easy, but sometime you want to remove cache entry before the limit date.
 ```java
-@DataService(id = ...)
+@DataService(resolver = ...)
 public class TestService {
   @JsCacheRemove(cls=TestService.class, methodName="methodCached", keys={"a.id"})
   public void doSomethingAndRemoveCache(Z z, A a) {
@@ -60,9 +60,9 @@ public class TestService {
 ### Remove All Results in specific javascript Cache
 Add a result in cache is easy, but sometime you want to remove cache entry before the limit date.
 ```java
-@DataService(id = ...)
+@DataService(resolver = ...)
 public class TestService {
-  @JsCacheRemoveAll(store=JsCacheStore.BROWSER)
+  @JsCacheRemoveAll()
   public void doSomethingAndRemoveCache(Z z, A a) {
      // After the success of this method all cache in BROWSER will be clear
      ...
