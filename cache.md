@@ -5,9 +5,9 @@ Ocelot allow simple cache on front end
 You have just annotate method that you like cache to the client.
 ```java
 package test;
-@DataService(id = ...)
+@DataService(resolver = ...)
 public class TestService {
-  @JsCacheResult(store=JsCacheStore.BROWSER, minute=2, keys={"a.id"})
+  @JsCacheResult(minute=2, keys={"a.id"})
   public Result methodCached(A a, B b, Collection<C> cs) {
      // the result of this methode will be cached on the client.
      // The key entry is the footprint of test.TestService.methodCached(a.getId())
