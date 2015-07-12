@@ -2,7 +2,7 @@
 ##Overview
 WildFly is a flexible, lightweight, managed application runtime that helps you build amazing applications.  
 
-Wildfly, like glassfish is the easiest way to use Ocelot, cause everything usefull for ocelot is in wildfly. Also, just ocelot dependencies, and use it.
+Wildfly, like glassfish is the easiest way to use Ocelot, cause everything usefull for ocelot is in wildfly. Also, just add ocelot dependencies, and use it.
 
 ```xml
   <!-- IN EJB MODULE -->
