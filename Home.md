@@ -1,5 +1,5 @@
 # OCELOT
-
+![](https://travis-ci.org/hhdevelopment/ocelot.svg?branch=master)
 [NEXUS](https://oss.sonatype.org/#nexus-search;quick~hhdev)
 [TICKET JIRA](https://issues.sonatype.org/browse/OSSRH-15324)
 
