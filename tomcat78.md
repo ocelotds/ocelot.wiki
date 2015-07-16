@@ -9,7 +9,7 @@ TomEE use an other CDI implementation [OpenWebBean](http://openwebbeans.apache.o
 Moreever we have to add json-p api and implementation. 
 
 ###WAR Module
-#### In web.xml
+#### In pom.xml
 ```xml
   <!-- OCELOT -->
   <dependency>
@@ -34,11 +34,25 @@ Moreever we have to add json-p api and implementation.
   <dependency>
     <groupId>org.jboss.weld.servlet</groupId>
     <artifactId>weld-servlet-core</artifactId>
-    <version>3.0.0.Alpha11</version>
+    <version>2.2.14.Final</version>
   </dependency>
   <!-- END WELD -->
 ```
 ##Configuration
-CDI is not native in Tomcat, we have to bootstrap it in the Web archive
-
+CDI is not native in Tomcat, so we have to bootstrap it in the Web archive
+###WAR Module
+#### In web.xml
+``` xml
+<!-- WELD -->
+<listener>
+  <listener-class>org.jboss.weld.environment.servlet.Listener</listener-class>
+</listener>
+<resource-env-ref>
+  <resource-env-ref-name>BeanManager</resource-env-ref-name>
+  <resource-env-ref-type>javax.enterprise.inject.spi.BeanManager</resource-env-ref-type>
+</resource-env-ref>-->
+```
+#### In context.xml
+``` xml
+```
 
