@@ -6,6 +6,8 @@ For early adopters of Java EE releases, GlassFish Server is an ideal way to lear
 
 Glassfish is the easiest way to use Ocelot, cause everything is in glassfish with lastest reference implementation. Also, just add ocelot dependencies, and use it.
 
+##Dependencies
+###JAR Module
 ```xml
   <!-- IN EJB MODULE -->
   <dependency>
@@ -15,6 +17,8 @@ Glassfish is the easiest way to use Ocelot, cause everything is in glassfish wit
   </dependency>
 ```
 
+##Dependencies
+###WAR Module
 ```xml
   <!-- IN WEB MODULE -->
   <dependency>
