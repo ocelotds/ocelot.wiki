@@ -24,3 +24,5 @@ Wildfly, like glassfish is the easiest way to use Ocelot, cause everything usefu
       <version>${ocelot.version}</version>
   </dependency>
 ```
+##Configuration
+Nothing... :-)
