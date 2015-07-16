@@ -16,8 +16,6 @@ Glassfish is the easiest way to use Ocelot, cause everything is in glassfish wit
       <version>${ocelot.version}</version>
   </dependency>
 ```
-
-##Dependencies
 ###WAR Module
 ```xml
   <!-- IN WEB MODULE -->
@@ -27,3 +25,5 @@ Glassfish is the easiest way to use Ocelot, cause everything is in glassfish wit
       <version>${ocelot.version}</version>
   </dependency>
 ```
+##Configuration
+Nothing... :-)
