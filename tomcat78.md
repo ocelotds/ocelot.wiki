@@ -54,5 +54,7 @@ CDI is not native in Tomcat, so we have to bootstrap it in the Web archive
 ```
 #### In context.xml
 ``` xml
+<!-- WELD -->
+<Resource name="BeanManager" auth="Container" type="javax.enterprise.inject.spi.BeanManager" factory="org.jboss.weld.resources.ManagerObjectFactory"/>
 ```
 
