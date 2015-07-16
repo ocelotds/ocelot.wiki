@@ -9,7 +9,6 @@ TomEE use an other CDI implementation [OpenWebBean](http://openwebbeans.apache.o
 Moreever we have to add json-p api and implementation. 
 
 ###WAR Module
-#### In pom.xml
 ```xml
   <!-- OCELOT -->
   <dependency>
