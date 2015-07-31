@@ -1,7 +1,9 @@
 # OCELOT
-![](https://travis-ci.org/hhdevelopment/ocelot.svg?branch=master)  
-[NEXUS](https://oss.sonatype.org/#nexus-search;quick~hhdev)
-[TICKET JIRA](https://issues.sonatype.org/browse/OSSRH-15324)
+![](https://travis-ci.org/hhdevelopment/ocelot.svg?branch=master)    
+[NEXUS](https://oss.sonatype.org/#nexus-search;quick~hhdev)  
+[TICKET JIRA](https://issues.sonatype.org/browse/OSSRH-15324)   
+[TICKET JIRA](https://issues.sonatype.org/browse/OSSRH-16869)   
+
 
 ## The best and easiest communication way between java and javascript
 Ocelot is the new name of zeldads framework, we change the name for refactor and remove right problems.
