@@ -1,3 +1,5 @@
+Doens't work actually, miss AfterBeanDiscovery in javaee-api-6.0-6.jar
+
 #[Apache TomEE](http://tomee.apache.org/apache-tomee.html)
 ##Overview
 Apache TomEE, pronounced "Tommy", is an all-Apache Java EE 6 Web Profile certified stack where Apache Tomcat is top dog. Apache TomEE is assembled from a vanilla Apache Tomcat zip file. We start with Apache Tomcat, add our jars and zip up the rest. The result is Tomcat with added EE features - TomEE.
