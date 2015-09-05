@@ -5,9 +5,6 @@ Guide server
 - [Oracle Glassfish 4](http://ocelotds.org/docs/servers/glassfish.html)
 - [Redhat Wildfly 9](http://ocelotds.org/docs/servers/wildfly.html)
 - [Apache Tomcat 7/8](http://ocelotds.org/docs/servers/tomcat.html)
-- ~~[Apache TomEE 1.7](tomee)~~
-- ~~[Apache Jetty 9](jetty9)~~
-- ~~[Oracle Weblogic 12](weblogic12)~~
 
 Guide backend
 - [EJB](http://ocelotds.org/docs/backend/ejb.html)
