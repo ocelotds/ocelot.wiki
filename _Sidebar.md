@@ -1,5 +1,5 @@
 [Ocelot](Home)  
-[How to](howto) 
+[How to](http://ocelotds.org/docs/quickstart.html) 
 
 Guide server
 - [Oracle Glassfish 4](glassfish4)
