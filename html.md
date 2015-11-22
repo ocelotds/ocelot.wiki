@@ -1,1 +1,0 @@
-<https://github.com/hhdevelopment/ocelot/wiki/howto>
