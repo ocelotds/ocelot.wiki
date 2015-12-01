@@ -24,13 +24,13 @@ Sonatype uses JIRA to manage requests.
 - [Create a New Project ticket](https://issues.sonatype.org/secure/CreateIssue.jspa?issuetype=21&pid=10134)
 
 Dans le ticket :  
-- préciser le groupId du projet pour moi ####fr.hhdev  
+- préciser le groupId du projet pour moi ####org.ocelotds
 Ce groupid correspond au nom de domaine que je possede
-- renseigner l'url du SCM pour moi : [ocelot](https://github.com/hhdevelopment/ocelot)
-- renseigner l'url du site du projet, je mets le [wiki](https://github.com/hhdevelopment/ocelot/wiki).
-- renseigner le username qui va publier les artifacts (le compte JIRA créé précedement)
+- renseigner l'url du SCM pour moi : [ocelot](https://github.com/ocelotds/ocelot)
+- renseigner l'url du site du projet, je mets le [wiki](https://ocelotds.org).
+- renseigner le username qui va publier les artifacts (le compte JIRA créé précédemment)
 
-Aprés cela l'admin va surement vous poser quelques questions pour completer, par exemple donner la visibilité du whois de votre nom de domaine. les ".fr" sont par defaut en anonyme.
+Après cela l'admin va surement vous poser quelques questions pour compléter, par exemple donner la visibilité du whois de votre nom de domaine. les ".fr" sont par défaut en anonyme.
 
 Enfin un post vous confirmera que la publication a été activée.
 
@@ -43,12 +43,12 @@ Pour pouvoir etre publier sur le repo les artifacts doivent être signé. Pour c
 Bien noter la passphrase
 
 OK, a ce stade le plus dur est fait....  
-Il faut maintenant parametrer le pom du projet que vous voulez publier.
+Il faut maintenant paramétrer le pom du projet que vous voulez publier.
 
 ### description et site 
 ```XML
 	<description>Framework  for communication way between java and javascript</description>	
-	<url>https://github.com/hhdevelopment</url>
+	<url>https://github.com/ocelotds/ocelot</url>
 ```
 
 ### les développeurs
@@ -72,16 +72,16 @@ Il faut maintenant parametrer le pom du projet que vous voulez publier.
 ### propriété du scm
 ```XML
 	<properties>
-		<project.scm.id>hhdevelopment</project.scm.id>
+		<project.scm.id>ocelotds</project.scm.id>
 	</properties>
 ```
 
 ### les urls scm
 ```XML
 	<scm>
-		<connection>scm:git:https://github.com/hhdevelopment/ocelot.git</connection>
-		<developerConnection>scm:git:https://github.com/hhdevelopment/ocelot.git</developerConnection>
-		<url>git@github.com:hhdevelopment/ocelot.git</url>
+		<connection>scm:git:https://github.com/ocelotds/ocelot.git</connection>
+		<developerConnection>scm:git:https://github.com/ocelotds/ocelot.git</developerConnection>
+		<url>git@github.com:ocelotds/ocelot.git</url>
 	</scm>	
 ```
 ### les depots cibles
@@ -162,8 +162,8 @@ Il faut maintenant parametrer le pom du projet que vous voulez publier.
 			</plugin>
 ```
 
-Il faut maintenant parametrer maven via le settings.xml  
-Ce fichiers en fonction de l'os peut être à plusieurs endroits differents, le plus simple étant de modifier celui dans le repertoire d'installation de maven (repertoire conf)
+Il faut maintenant paramétrer maven via le settings.xml  
+Ce fichiers en fonction de l'os peut être à plusieurs endroits différents, le plus simple étant de modifier celui dans le répertoire d'installation de maven (repertoire conf)
 
 ### information d'authentification du server sonatype
 ```XML
@@ -202,7 +202,7 @@ Ce fichiers en fonction de l'os peut être à plusieurs endroits differents, le 
 Voilà normalement tout est fait à ce stade plus qu'a tester.
 
 ## publish snapshot
-Aller dans le repertoire du projet que l'on veut publier.
+Aller dans le répertoire du projet que l'on veut publier.
 puis 
 ```sh
 /pathmaven/mvn -DskipTests=true deploy
