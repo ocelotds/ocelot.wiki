@@ -42,6 +42,10 @@ Pour pouvoir etre publier sur le repo les artifacts doivent être signé. Pour c
 [gpg --gen-key](https://www.gnupg.org/howtos/fr/GPGMiniHowto-3.html#ss3.1)   
 Bien noter la passphrase
 
+### Publier la public key chez sonatype
+gpg --list-keys
+gpg --keyserver hkp://pgp.mit.edu --send-keys IDENTIFIANTKEYPUB
+
 OK, a ce stade le plus dur est fait....  
 Il faut maintenant paramétrer le pom du projet que vous voulez publier.
 
