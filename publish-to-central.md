@@ -43,7 +43,7 @@ Pour pouvoir etre publier sur le repo les artifacts doivent être signé. Pour c
 Bien noter la passphrase
 
 ### Publier la public key chez sonatype
-gpg --list-keys
+gpg --list-keys    
 gpg --keyserver hkp://pgp.mit.edu --send-keys IDENTIFIANTKEYPUB
 
 OK, a ce stade le plus dur est fait....  
